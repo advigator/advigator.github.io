@@ -1,2 +1,3 @@
-Sito pubblico di NutriPlan (supporto, informativa sulla privacy, crediti delle immagini): https://advigator.github.io/nutriplan/
-Questo indirizzo è usato da App Store, Google Play e dall'app: non spostare la cartella `nutriplan/` e non rendere privato il repository.
+# Copia automatica: non modificare qui
+Pagine pubbliche di NutriPlan, https://advigator.github.io/nutriplan/. Le modifiche fatte qui si perdono alla prossima pubblicazione:
+la fonte è la cartella `site/` del progetto. App Store, Google Play e l'app usano questo indirizzo: non rendere privato il repository.
