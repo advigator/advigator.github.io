@@ -1,28 +1,108 @@
 <!doctype html>
 <html lang="en">
+<head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>NutriPlan – Download and support</title>
-<meta property="og:title" content="NutriPlan">
-<meta property="og:description" content="A weekly meal plan with step-by-step recipes and a grocery list.">
-<meta property="og:image" content="https://advigator.github.io/nutriplan/icon.png">
-<!-- the app shares this address: Italian phones go to the Italian page, unless English was chosen there -->
-<script>if(/^it/i.test(navigator.language)&&location.hash!='#en')location.replace('it/')</script>
-<link rel="stylesheet" href="style.css">
-<p class="lang"><b>English</b> · <a href="it/">Italiano</a></p>
-<h1>NutriPlan</h1>
-<p>A weekly meal plan with step-by-step recipes and a grocery list.</p>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>NutriPlan – A week of balanced meals</title>
+<meta name="description" content="A weekly meal plan made for you, with step-by-step recipes and a grocery list. Free, no account.">
+<link rel="canonical" href="https://advigator.github.io/nutriplan/">
+<link rel="alternate" hreflang="en" href="https://advigator.github.io/nutriplan/">
+<link rel="alternate" hreflang="it" href="https://advigator.github.io/nutriplan/it/">
+<!-- What WhatsApp, Messages and the others show when the link is shared (image: site/source/images.sh) -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://advigator.github.io/nutriplan/">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="NutriPlan">
+<meta property="og:title" content="NutriPlan – A week of balanced meals">
+<meta property="og:description" content="A weekly meal plan made for you, with step-by-step recipes and a grocery list. Free, no account.">
+<meta property="og:image" content="https://advigator.github.io/nutriplan/img/share-en.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="NutriPlan: A week of balanced meals">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ddebd8">
+<link rel="icon" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="stylesheet" href="home.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+<img src="img/logo.svg" alt="NutriPlan" width="143" height="34">
+<nav><span class="lang" role="group" aria-label="Language"><b lang="en" aria-current="page">English</b><a href="it/" lang="it" hreflang="it">Italiano</a></span><a class="get" href="#download">Get the app</a></nav>
+</div></header>
+
+<main>
+<section class="hero"><div class="wrap">
+<div class="hero-text">
+<h1>A week of balanced meals</h1>
+<p class="lead">A plan made for you, step-by-step recipes with photos and a grocery list that’s ready to go.</p>
 <!-- The store links have only the ID (NutriCore AppInfo.swift, checked by AppInfoTests): no name, no country -->
-<p class="stores">
-<a href="https://apps.apple.com/app/id6848304388"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg><span>App Store<small>iPhone</small></span></a>
-<a href="https://play.google.com/store/apps/details?id=app.nutriplan"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path fill="#00a0ff" d="M4 1.8 14 12 4 22.2z"/><path fill="#00f076" d="M4 1.8 17.2 8.8 14 12z"/><path fill="#ff3a44" d="M4 22.2 17.2 15.2 14 12z"/><path fill="#ffe000" d="M17.2 8.8 22.6 12l-5.4 3.2L14 12z"/></svg><span>Google Play<small>Android · coming soon</small></span></a>
-</p>
-<h2>Support</h2>
-<p>For questions, problems or suggestions, email <a href="mailto:support@advigator.com">support@advigator.com</a>.</p>
+<div class="stores">
+<a href="https://apps.apple.com/app/id6848304388"><svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg><span><small>Download on the</small>App Store</span></a>
+<a href="https://play.google.com/store/apps/details?id=app.nutriplan"><svg width="32" height="32" viewBox="0 0 24 24" aria-hidden="true"><path fill="#00a0ff" d="M4 1.8 14 12 4 22.2z"/><path fill="#00f076" d="M4 1.8 17.2 8.8 14 12z"/><path fill="#ff3a44" d="M4 22.2 17.2 15.2 14 12z"/><path fill="#ffe000" d="M17.2 8.8 22.6 12l-5.4 3.2L14 12z"/></svg><span><small>Coming soon to</small>Google Play</span></a>
+</div>
+<p class="note">Free · No account · iPhone with iOS 26 or later</p>
+</div>
+<div class="hero-art">
+<div class="phone"><img src="img/plan-en.webp" alt="A NutriPlan day: the breakfast of the weekly plan, with photo, ingredients and time" width="780" height="1488"></div>
+<img class="plate" src="img/salmon.webp" alt="Salmon with buckwheat and red cabbage" width="400" height="400">
+<div class="chip"><span><b>Yellow-flesh potatoes</b>350 g</span><svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="17" fill="#2e6a4c"/><path d="M10.5 17.5l4.3 4.3 8.7-9" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+</div>
+</div></section>
+
+<section class="features"><div class="wrap">
+<h2 class="green">From plan to plate</h2>
+<div class="bento">
+<article class="card wide steps"><div><h3>A photo for every step</h3><p>Quantities and times always in view, from cutting board to plate.</p></div><img src="img/step.webp" alt="Buckwheat simmering in a pot, a step of the recipe" width="1110" height="600" loading="lazy"></article>
+<article class="card shop"><div><h3>Your groceries, sorted</h3><p>Grouped by aisle.</p></div><div class="phone"><img src="img/shopping-en.webp" alt="The grocery list in NutriPlan" width="600" height="523" loading="lazy"></div></article>
+<article class="card diet"><div><h3>Allergies and tastes respected</h3><p>Allergies, intolerances and foods you don’t eat stay out of every recipe.</p></div><div class="dishes"><img src="img/dish-1.webp" alt="Corn pasta with broccoli and fava beans" width="240" height="240" loading="lazy"><img src="img/dish-2.webp" alt="Ricotta meatballs in tomato sauce" width="240" height="240" loading="lazy"><img src="img/dish-3.webp" alt="Salmon with cardoons and radicchio" width="240" height="240" loading="lazy"></div></article>
+<article class="card wide family"><img src="img/gnocchi.webp" alt="Gnocchi alla sorrentina in a baking dish" width="1000" height="747" loading="lazy"><div><h3 class="green">For you, or the whole family</h3><p>One plan, with the right portions for each person. Not in the mood for a dish? Swap it in one tap.</p></div></article>
+</div>
+</div></section>
+
+<section class="download" id="download"><div class="wrap">
+<div class="text">
+<h2>Download NutriPlan</h2>
+<p>Enter your details, add what you don’t eat, and your weekly plan is created on your phone.</p>
+<div class="stores">
+<a href="https://apps.apple.com/app/id6848304388"><svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg><span><small>Download on the</small>App Store</span></a>
+<a href="https://play.google.com/store/apps/details?id=app.nutriplan"><svg width="32" height="32" viewBox="0 0 24 24" aria-hidden="true"><path fill="#00a0ff" d="M4 1.8 14 12 4 22.2z"/><path fill="#00f076" d="M4 1.8 17.2 8.8 14 12z"/><path fill="#ff3a44" d="M4 22.2 17.2 15.2 14 12z"/><path fill="#ffe000" d="M17.2 8.8 22.6 12l-5.4 3.2L14 12z"/></svg><span><small>Coming soon to</small>Google Play</span></a>
+</div>
+<p class="note">Free · No account · iPhone with iOS 26 or later</p>
+</div>
+<div class="qr"><img src="img/qr.svg" alt="QR code of this page" width="196" height="196" loading="lazy">Scan with your phone</div>
+</div></section>
+
+<section class="faq"><div class="wrap">
 <h2>FAQ</h2>
-<p><b>Do I need an account?</b> No. Your plan is calculated on your phone, and your profile and plans stay on your device.</p>
-<p><b>How do I delete my data?</b> Delete the app: your profile and your plans are deleted with it. The app sends no data.</p>
-<p>Privacy policy: <a href="privacy/en/">English</a> · <a href="privacy/it/">Italiano</a> · <a href="privacy/es/">Español</a> · <a href="privacy/fr/">Français</a> · <a href="privacy/de/">Deutsch</a> · <a href="privacy/pt-BR/">Português (Brasil)</a></p>
-<p>Terms of service: <a href="terms/en/">English</a> · <a href="terms/it/">Italiano</a> · <a href="terms/es/">Español</a> · <a href="terms/fr/">Français</a> · <a href="terms/de/">Deutsch</a> · <a href="terms/pt-BR/">Português (Brasil)</a></p>
-<p><small>© 2026 ADVIGATOR S.R.L.</small></p>
+<div class="list">
+<div><h3>Do I need an account?</h3><p>No. Your plan is calculated on your phone, and your profile and plans stay on your device.</p></div>
+<div><h3>How do I delete my data?</h3><p>Delete the app: your profile and your plans are deleted with it. The app sends no data.</p></div>
+<div id="support"><h3>How do I contact support?</h3><p>For questions, problems or suggestions, email <a href="mailto:support@advigator.com">support@advigator.com</a>.</p></div>
+</div>
+</div></section>
+</main>
+
+<footer><div class="wrap"><div class="in">
+<!-- App Store, Google Play and the app use these addresses: never change or remove them (AppInfoTests). Each page has its own language selector -->
+<div class="links">
+<a href="privacy/en/">Privacy policy</a>
+<a href="terms/en/">Terms of service</a>
+<a href="credits/en/">Photo credits</a>
+</div>
+<p>NutriPlan is not a medical device and does not replace a doctor or dietitian.</p>
+<p>© 2026 ADVIGATOR S.R.L.</p>
+</div></div></footer>
+
+<!-- Phones only: the stores stay at hand while scrolling, hidden when the big buttons are on screen -->
+<nav class="bar off" aria-label="Download the app">
+<a href="https://apps.apple.com/app/id6848304388"><svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg><span><small>Download on the</small>App Store</span></a>
+<a href="https://play.google.com/store/apps/details?id=app.nutriplan"><svg width="32" height="32" viewBox="0 0 24 24" aria-hidden="true"><path fill="#00a0ff" d="M4 1.8 14 12 4 22.2z"/><path fill="#00f076" d="M4 1.8 17.2 8.8 14 12z"/><path fill="#ff3a44" d="M4 22.2 17.2 15.2 14 12z"/><path fill="#ffe000" d="M17.2 8.8 22.6 12l-5.4 3.2L14 12z"/></svg><span><small>Coming soon to</small>Google Play</span></a>
+</nav>
+<script>
+const bar=document.querySelector('.bar'),seen=new Set()
+const io=new IntersectionObserver(es=>{es.forEach(e=>e.isIntersecting?seen.add(e.target):seen.delete(e.target));bar.classList.toggle('off',seen.size>0)})
+document.querySelectorAll('.stores').forEach(s=>io.observe(s))
+</script>
+</body>
 </html>
